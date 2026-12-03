@@ -164,7 +164,7 @@ eBookCreator/
     │   │   │   ├── Hero.jsx
     │   │   │   └── Testimonials.jsx
     │   │   ├── layout/
-    │   │   │   ├── DasboardLayout.jsx    
+    │   │   │   ├── DashboardLayout.jsx    
     │   │   │   ├── Navbar.jsx
     │   │   │   └── ProfileDropdown.jsx
     │   │   ├── modals/
