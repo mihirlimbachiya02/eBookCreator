@@ -7,7 +7,7 @@ import mongoose from "mongoose";
 import helmet from "helmet";
 
 import { fileURLToPath } from "url";
-import rateLimit from "express-rate-limit";
+import { rateLimit } from "express-rate-limit";
 import uploadedBookRoutes from "./routes/uploadedBookRoutes.js";
 import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoute.js";
